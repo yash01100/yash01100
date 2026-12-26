@@ -1,26 +1,24 @@
-
-<!-- PROFILE BANNER -->
 ![Yash Raj - AI-Powered Developer Portfolio](./Yash%20Raj_%20AI-Powered%20Developer%20Portfolio.png)
 
 <h1 align="center">Hi 👋, I'm Yash Raj</h1>
 
 <h3 align="center">
-  Software Engineer | AI Enthusiast | Startup Builder
+Full Stack Developer | AI & Machine Learning Enthusiast
 </h3>
 
 <p align="center">
-  Building scalable technology products using AI, IoT and Full-Stack Development.
+Building intelligent, scalable and user-friendly web applications.
 </p>
 
 <p align="center">
   <a href="https://yashrajportfoliocom.lovable.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge"/>
   </a>
   <a href="https://leetcode.com/u/yash__raj__764/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
   </a>
   <a href="mailto:rajyash123450@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
@@ -29,54 +27,57 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech Computer Science Engineering student at K.R. Mangalam University.
-- 💻 Interested in Software Development, Artificial Intelligence and problem-solving.
-- 🤖 Building **ARYNEXA AI**, an AI-powered digital assistant.
-- 🧠 Practising Data Structures and Algorithms on LeetCode using C++.
-- 🚀 Interested in building useful products and startup ideas.
-- 🌱 Continuously learning new technologies and improving my development skills.
+- 💻 Passionate about Full Stack Development and Artificial Intelligence.
+- 🤖 Building ARYNEXA AI, an intelligent digital companion.
+- 🧠 Practising Data Structures and Algorithms using C++.
+- 🚀 Exploring Machine Learning, LLM Integration and scalable web applications.
+- 🌱 Continuously learning and building real-world technology products.
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🤖 ARYNEXA AI
-An AI-powered digital companion with chat and document-related features.
+An AI-powered digital assistant designed for intelligent conversations and productivity.
 
-- Technologies: React, Vite, Node.js, Express and OpenAI API.
-- Focus: AI assistance and full-stack development.
-- Repository: Add your ARYNEXA AI repository link here.
+- AI Chat and document question answering
+- Study and Coding assistance
+- Voice interaction and task management
+- Technologies: React, Node.js, Express, MongoDB, Groq and Ollama
 
-### 🏥 Real-Time Hospital Bed & Oxygen Supply Management
-An AI and IoT-focused dashboard for hospital resource monitoring.
+[Repository](https://github.com/yash01100/ARYNEXA-AI) |
+[Live Demo](https://arynexa-ai.vercel.app/)
 
-- Tracks hospital bed and oxygen supply information.
-- Explores predictive analytics and resource management.
-- 🔗 [View Live Project](https://healthflow-ai-suite.lovable.app/)
+### 🌦️ Bihar Weather Intelligence Dashboard
+An AI-powered weather forecasting and analysis platform covering 38 districts of Bihar.
 
-### 🔐 Fingerprint-X
-A machine-learning project involving fingerprint image analysis.
+- Machine Learning model with 88.37% accuracy
+- Seven-day weather forecasting
+- Local AI integration using Ollama
+- Technologies: React, FastAPI, Python, Scikit-learn
 
-- Uses image preprocessing and deep learning.
-- Built using Python and TensorFlow/Keras.
-- Focus: Computer vision and ML experimentation.
+[Repository](https://github.com/yash01100/BIHAR-WEATHER-DASHBOARD) |
+[Live Demo](https://bihar-weather-dashboard.vercel.app/)
 
-### 📇 Contact Management System
-A project for managing contact information.
+### 🔐 FINGERPRINT-X
+A deep learning project for fingerprint image classification and analysis.
 
-- Focus: Data handling and programming fundamentals.
-- Repository: [Contact Management System](https://github.com/yash01100/CONTACT-MANAGEMENT-SYSTEM)
+- Fingerprint image preprocessing
+- Deep learning-based classification
+- Technologies: Python, TensorFlow, Keras and Streamlit
 
-### 🌡️ Temperature Converter
-A utility project for converting temperature units.
-
-- Repository: [Temperature Converter](https://github.com/yash01100/Temperature-Convertor)
+[Repository](https://github.com/yash01100/FINGERPRINT-X)
 
 ---
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,react,nodejs,express,mongodb,html,css,git,github,vscode,tensorflow" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,react,nodejs,express,mongodb,fastapi,git,github,vscode,docker,tensorflow,vercel,render" alt="Tech Stack"/>
+</p>
+
+<p align="center">
+REST APIs • Pandas • Scikit-learn • Ollama • Groq • LLM Integration
 </p>
 
 ---
@@ -85,13 +86,7 @@ A utility project for converting temperature units.
 
 <p align="center">
   <a href="https://leetcode.com/u/yash__raj__764/">
-    <img src="https://leetcard.jacoblin.cool/yash__raj__764?theme=dark&font=Baloo_2" alt="Yash Raj's LeetCode Stats"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/yash__raj__764/">
-    Visit My LeetCode Profile
+    <img src="https://leetcard.jacoblin.cool/yash__raj__764?theme=dark&font=Baloo_2" alt="LeetCode Stats"/>
   </a>
 </p>
 
@@ -100,12 +95,12 @@ A utility project for converting temperature units.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yash01100&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yash01100&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=yash01100&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yash01100&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yash01100&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+  <img src="https://streak-stats.demolab.com?user=yash01100&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -114,13 +109,13 @@ A utility project for converting temperature units.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yash-raj-1bab00329/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/yash_raj_764/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-purple?style=for-the-badge&logo=instagram" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
   <a href="mailto:rajyash123450@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Email-red?style=for-the-badge&logo=gmail" alt="Email"/>
+    <img src="https://img.shields.io/badge/Gmail-Email-red?style=for-the-badge&logo=gmail"/>
+  </a>
+  <a href="https://yashrajportfoliocom.lovable.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge"/>
   </a>
 </p>
 
