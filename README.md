@@ -92,15 +92,16 @@ REST APIs • Pandas • Scikit-learn • Ollama • Groq • LLM Integration
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yash01100&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yash01100&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=yash01100&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yash01100&theme=tokyonight&hide_border=true"/>
+  <a href="https://github.com/yash01100">
+    View My GitHub Profile
+  </a>
 </p>
 
 ---
